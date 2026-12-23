@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Caffora: a premium specialty cafe and shareable customer experience designed for sustainable growth.">
+    <title>CAFFORA | More Than Coffee</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="img/logo.png">
+</head>
+<body>
+    <nav>
+        <a class="logo" href="#top" aria-label="CAFFORA home">
+            <span class="logo-mark" aria-hidden="true"><img src="img/logo.png" alt=""><i></i><i></i></span>
+            <span>CAFFORA</span>
+        </a>
+        <ul>
+            <li><a href="#about">Concept</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#business">Business</a></li>
+            <li><a href="#customers">Customers</a></li>
+            <li><a href="#promotion">20% OFF</a></li>
+            <li><a href="#projection">Projection</a></li>
+            <li><a href="#investment">Investment</a></li>
+            <li><button class="cart-trigger" id="cartTrigger" type="button" aria-label="Open cart"><span class="cart-icon" aria-hidden="true">🛍</span><span class="cart-label">Cart</span><b id="cartCount">0</b></button></li>
+        </ul>
+    </nav>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Your Caffora cart" aria-hidden="true">
+        <div class="cart-head"><div><span class="eyebrow">Your order</span><h2>Caffora Cart</h2></div><button class="cart-close" id="cartClose" type="button" aria-label="Close cart">×</button></div>
+        <div class="cart-items" id="cartItems"><p class="cart-empty">Your cart is waiting for something delicious.</p></div>
+        <div class="cart-footer"><div><span>Subtotal</span><strong id="cartTotal">₹0</strong></div><button class="checkout-btn" type="button">Checkout <span>→</span></button></div>
+    </aside>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <header id="top" class="hero">
+        <div class="hero-vapour" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="hero-content">
+            <div class="hero-brand">CAFFORA</div><h1>YOUR COFFEE<br>YOUR MOOD</h1>
+            <h2>More than coffee. It is an experience worth sharing.</h2>
+            <p>
+                Specialty beverages, memorable moments and customer-powered marketing in one modern cafe concept.
+            </p>
+            <a href="#promotion" class="hero-offer">
+                📸 Post your visit and get 20% OFF
+            </a>
+            <br>
+            <a href="#investment" class="btn">Explore the opportunity</a>
+            <a href="#projection" class="btn alt">View the model</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="about">
+            <div class="section-head">
+                <div class="eyebrow">The concept</div>
+                <h2 class="title">A cafe where the customer becomes part of the brand.</h2>
+            </div>
+            <div class="about-grid">
+                <p class="about-text">
+                    CAFFORA combines specially selected beans, premium ingredients and a highly shareable cafe environment. The goal is simple: create a product customers love, then turn every memorable visit into an authentic invitation for the next customer.
+                </p>
+                <div class="signal">
+                    <strong>Customer experience → Social content → New customers</strong>
+                    <span>Our experience is designed to support organic, repeatable growth.</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-showcase">
+            <div class="section-head center">
+                <div class="eyebrow">The Caffora Collection</div>
+                <h2 class="title">Ready Products, crafted for every kind of coffee moment.</h2>
+                <p class="subtitle">Choose a signature favourite, or create a cup that matches exactly how you feel today.</p>
+            </div>
+
+            <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+                <button class="menu-tab" type="button" data-filter="all">All favourites</button>
+                <button class="menu-tab" type="button" data-filter="coffee">Coffee</button>
+                <button class="menu-tab" type="button" data-filter="dessert">Desserts</button>
+                <button class="menu-tab" type="button" data-filter="ice-cream">Ice cream</button>
+                <button class="menu-tab" type="button" data-filter="refreshers">Refreshers</button>
+            </div>
+
+            <div class="ready-products initial-coffee">
+                <article class="coffee-card premium-card" data-category="coffee">
+                    <div class="product-top"><span class="product-tag">SIGNATURE</span><span class="product-icon">☕</span></div>
+                    <h3>Velvet Espresso</h3>
+                    <p>Bold espresso with a silky crema and deep roasted finish.</p>
+                    <div class="product-meta"><span>Rich • Bold</span><strong>₹149</strong><button class="add-to-cart" type="button" data-name="Velvet Espresso" data-price="149">Add +</button></div>
+                </article>
+                <article class="coffee-card premium-card" data-category="coffee">
+                    <div class="product-top"><span class="product-tag">BESTSELLER</span><span class="product-icon">🍫</span></div>
+                    <h3>Mocha Noir</h3>
+                    <p>Espresso, premium cocoa and steamed milk with a luxurious chocolate finish.</p>
+                    <div class="product-meta"><span>Sweet • Indulgent</span><strong>₹179</strong><button class="add-to-cart" type="button" data-name="Mocha Noir" data-price="179">Add +</button></div>
+                </article>
+                <article class="coffee-card premium-card" data-category="coffee">
+                    <div class="product-top"><span class="product-tag">SMOOTH</span><span class="product-icon">🥥</span></div>
+                    <h3>Coconut Cloud</h3>
+                    <p>Silky coffee with fresh coconut notes for a light, tropical finish.</p>
+                    <div class="product-meta"><span>Creamy • Fresh</span><strong>₹169</strong><button class="add-to-cart" type="button" data-name="Coconut Cloud" data-price="169">Add +</button></div>
+                </article>
+                <article class="coffee-card premium-card" data-category="coffee">
+                    <div class="product-top"><span class="product-tag">NATURAL</span><span class="product-icon">🍯</span></div>
+                    <h3>Honey Roast</h3>
+                    <p>Warm roasted coffee balanced with naturally mellow honey sweetness.</p>
+                    <div class="product-meta"><span>Warm • Balanced</span><strong>₹179</strong><button class="add-to-cart" type="button" data-name="Honey Roast" data-price="179">Add +</button></div>
+                </article>
+                <article class="coffee-card premium-card" data-category="coffee">
+                    <div class="product-top"><span class="product-tag">PREMIUM</span><span class="product-icon">🌰</span></div>
+                    <h3>Hazelnut Reserve</h3>
+                    <p>Full-bodied coffee layered with roasted hazelnut and a creamy finish.</p>
+                    <div class="product-meta"><span>Nutty • Creamy</span><strong>₹199</strong><button class="add-to-cart" type="button" data-name="Hazelnut Reserve" data-price="199">Add +</button></div>
+                </article>
+                <article class="coffee-card premium-card" data-category="coffee">
+                    <div class="product-top"><span class="product-tag">DISCOVER</span><span class="product-icon">✨</span></div>
+                    <h3>Caffora Mystery</h3>
+                    <p>A rotating signature creation for guests who love a delicious surprise.</p>
+                    <div class="product-meta"><span>Surprise • Special</span><strong>₹219</strong><button class="add-to-cart" type="button" data-name="Caffora Mystery" data-price="219">Add +</button></div>
+                </article>
+                <article class="coffee-card premium-card" data-category="dessert"><div class="product-top"><span class="product-tag">DESSERT</span><span class="product-icon">🍰</span></div><h3>Burnt Basque Cheesecake</h3><p>Silky centre, caramelised top and a gentle coffee-friendly tang.</p><div class="product-meta"><span>Silky • Caramel</span><strong>₹229</strong><button class="add-to-cart" type="button" data-name="Burnt Basque Cheesecake" data-price="229">Add +</button></div></article>
+                <article class="coffee-card premium-card" data-category="dessert"><div class="product-top"><span class="product-tag">DESSERT</span><span class="product-icon">🍪</span></div><h3>Sea Salt Cookie</h3><p>Warm chocolate cookie finished with flaky sea salt and toasted butter.</p><div class="product-meta"><span>Warm • Chocolate</span><strong>₹129</strong><button class="add-to-cart" type="button" data-name="Sea Salt Cookie" data-price="129">Add +</button></div></article>
+                <article class="coffee-card premium-card" data-category="ice-cream"><div class="product-top"><span class="product-tag">ICE CREAM</span><span class="product-icon">🍨</span></div><h3>Affogato Cloud</h3><p>Vanilla bean ice cream drowned in a shot of hot Velvet Espresso.</p><div class="product-meta"><span>Cold • Bold</span><strong>₹199</strong><button class="add-to-cart" type="button" data-name="Affogato Cloud" data-price="199">Add +</button></div></article>
+                <article class="coffee-card premium-card" data-category="ice-cream"><div class="product-top"><span class="product-tag">ICE CREAM</span><span class="product-icon">🍧</span></div><h3>Salted Caramel Scoop</h3><p>Buttery caramel ice cream with roasted pecans and a bright salt finish.</p><div class="product-meta"><span>Buttery • Nutty</span><strong>₹179</strong><button class="add-to-cart" type="button" data-name="Salted Caramel Scoop" data-price="179">Add +</button></div></article>
+                <article class="coffee-card premium-card" data-category="refreshers"><div class="product-top"><span class="product-tag">REFRESHER</span><span class="product-icon">🍓</span></div><h3>Berry Basil Fizz</h3><p>Crushed berries, fragrant basil and sparkling citrus over ice.</p><div class="product-meta"><span>Bright • Sparkling</span><strong>₹159</strong><button class="add-to-cart" type="button" data-name="Berry Basil Fizz" data-price="159">Add +</button></div></article>
+                <article class="coffee-card premium-card" data-category="refreshers"><div class="product-top"><span class="product-tag">REFRESHER</span><span class="product-icon">🍋</span></div><h3>Yuzu Tonic</h3><p>Japanese citrus, tonic bubbles and a clean, sunlit finish.</p><div class="product-meta"><span>Crisp • Zesty</span><strong>₹169</strong><button class="add-to-cart" type="button" data-name="Yuzu Tonic" data-price="169">Add +</button></div></article>
+                <article class="coffee-card premium-card" data-category="dessert"><div class="product-top"><span class="product-tag">DESSERT</span><span class="product-icon">🍮</span></div><h3>Cardamom Tiramisu</h3><p>Mascarpone, espresso-soaked sponge and a fragrant cardamom dusting.</p><div class="product-meta"><span>Spiced • Creamy</span><strong>₹249</strong><button class="add-to-cart" type="button" data-name="Cardamom Tiramisu" data-price="249">Add +</button></div></article>
+                <article class="coffee-card premium-card" data-category="ice-cream"><div class="product-top"><span class="product-tag">ICE CREAM</span><span class="product-icon">🍦</span></div><h3>Pistachio Silk</h3><p>Slow-churned pistachio gelato with a delicate roasted nut finish.</p><div class="product-meta"><span>Nutty • Silky</span><strong>₹189</strong><button class="add-to-cart" type="button" data-name="Pistachio Silk" data-price="189">Add +</button></div></article>
+                <article class="coffee-card premium-card" data-category="refreshers"><div class="product-top"><span class="product-tag">REFRESHER</span><span class="product-icon">🥭</span></div><h3>Mango Chili Cooler</h3><p>Sun-ripened mango, lime and a tiny chili spark served over crushed ice.</p><div class="product-meta"><span>Tropical • Bright</span><strong>₹179</strong><button class="add-to-cart" type="button" data-name="Mango Chili Cooler" data-price="179">Add +</button></div></article>
+            </div>
+
+            <div class="builder-wrap" id="coffee-builder">
+                <div class="builder-intro">
+                    <div class="eyebrow">CAFFORA PERSONAL</div>
+                    <h2 class="title">MAKE YOUR<br>OWN COFFEE</h2>
+                    <p>Build your cup in five steps. Your choices shape the body, sweetness, aroma and personality of your coffee.</p>
+                    <div class="builder-promise">
+                        <span>01</span><div><strong>Your taste</strong><small>You choose every layer.</small></div>
+                    </div>
+                    <div class="builder-promise">
+                        <span>02</span><div><strong>Your mood</strong><small>Your emotion guides the final profile.</small></div>
+                    </div>
+                    <div class="builder-promise">
+                        <span>03</span><div><strong>Your cup</strong><small>We turn the combination into a recommendation.</small></div>
+                    </div>
+                </div>
+
+                <div class="builder-panel">
+                    <div class="builder-progress"><span id="builderProgress">Step 1 of 5</span><div><i id="progressBar"></i></div><strong id="builderPrice">₹149</strong></div>
+
+                    <div class="builder-step active" data-step="1">
+                        <span class="step-kicker">01 / COFFEE STYLE</span>
+                        <h3>How do you want your coffee?</h3>
+                        <div class="choice-grid">
+                            <button type="button" class="choice" data-group="coffee" data-value="Espresso" data-desc="concentrated, intense and aromatic"><b>Espresso</b><small>Intense & concentrated</small></button>
+                            <button type="button" class="choice" data-group="coffee" data-value="Americano" data-desc="clean, smooth and easy-drinking"><b>Americano</b><small>Clean & smooth</small></button>
+                            <button type="button" class="choice" data-group="coffee" data-value="Latte" data-desc="silky, creamy and mellow"><b>Latte</b><small>Silky & creamy</small></button>
+                            <button type="button" class="choice" data-group="coffee" data-value="Cappuccino" data-desc="rich, foamy and balanced"><b>Cappuccino</b><small>Foamy & balanced</small></button>
+                        </div>
+                    </div>
+
+                    <div class="builder-step" data-step="2">
+                        <span class="step-kicker">02 / MILK</span>
+                        <h3>Choose your milk.</h3>
+                        <div class="choice-grid">
+                            <button type="button" class="choice" data-group="milk" data-value="Full Cream Milk" data-desc="rich, creamy and full-bodied"><b>Full Cream</b><small>Rich & creamy</small></button>
+                            <button type="button" class="choice" data-group="milk" data-value="Low Fat Milk" data-desc="lighter with a clean finish"><b>Low Fat</b><small>Light & clean</small></button>
+                            <button type="button" class="choice" data-group="milk" data-value="Oat Milk" data-desc="silky with gentle cereal sweetness"><b>Oat Milk</b><small>Silky & naturally sweet</small></button>
+                            <button type="button" class="choice" data-group="milk" data-value="Almond Milk" data-desc="light, nutty and aromatic"><b>Almond Milk</b><small>Light & nutty</small></button>
+                            <button type="button" class="choice" data-group="milk" data-value="Coconut Milk" data-desc="creamy with a tropical aroma"><b>Coconut Milk</b><small>Creamy & tropical</small></button>
+                            <button type="button" class="choice" data-group="milk" data-value="No Milk" data-desc="pure coffee character with maximum clarity"><b>No Milk</b><small>Pure coffee character</small></button>
+                        </div>
+                    </div>
+
+                    <div class="builder-step" data-step="3">
+                        <span class="step-kicker">03 / BEAN</span>
+                        <h3>Choose your coffee bean.</h3>
+                        <div class="choice-grid">
+                            <button type="button" class="choice" data-group="bean" data-value="Arabica" data-desc="fragrant, smooth and naturally sweet"><b>Arabica</b><small>Floral • Smooth</small></button>
+                            <button type="button" class="choice" data-group="bean" data-value="Robusta" data-desc="strong, earthy and high in body"><b>Robusta</b><small>Strong • Earthy</small></button>
+                            <button type="button" class="choice" data-group="bean" data-value="Arabica–Robusta Blend" data-desc="balanced with body, aroma and a lasting finish"><b>House Blend</b><small>Balanced • Full body</small></button>
+                            <button type="button" class="choice" data-group="bean" data-value="Dark Roast Arabica" data-desc="deep, smoky and bittersweet"><b>Dark Roast</b><small>Deep • Smoky</small></button>
+                        </div>
+                    </div>
+
+                    <div class="builder-step" data-step="4">
+                        <span class="step-kicker">04 / SWEETNESS</span>
+                        <h3>How sweet should it be?</h3>
+                        <div class="choice-grid">
+                            <button type="button" class="choice" data-group="sugar" data-value="No Sugar" data-desc="clean and coffee-forward"><b>No Sugar</b><small>Pure & clean</small></button>
+                            <button type="button" class="choice" data-group="sugar" data-value="Cane Sugar" data-desc="classic, crisp sweetness"><b>Cane Sugar</b><small>Classic sweetness</small></button>
+                            <button type="button" class="choice" data-group="sugar" data-value="Brown Sugar" data-desc="caramel-like and slightly deeper"><b>Brown Sugar</b><small>Caramel depth</small></button>
+                            <button type="button" class="choice" data-group="sugar" data-value="Honey" data-desc="soft, floral and naturally mellow"><b>Honey</b><small>Soft & floral</small></button>
+                            <button type="button" class="choice" data-group="sugar" data-value="Jaggery" data-desc="warm, earthy and traditionally sweet"><b>Jaggery</b><small>Warm & earthy</small></button>
+                        </div>
+                    </div>
+
+                    <div class="builder-step" data-step="5">
+                        <span class="step-kicker">05 / YOUR EMOTION</span>
+                        <h3>What are you feeling right now?</h3>
+                        <div class="choice-grid mood-grid">
+                            <button type="button" class="choice" data-group="mood" data-value="Focused"><b>🎯 Focused</b><small>I need clarity</small></button>
+                            <button type="button" class="choice" data-group="mood" data-value="Happy"><b>☀️ Happy</b><small>Make it joyful</small></button>
+                            <button type="button" class="choice" data-group="mood" data-value="Relaxed"><b>🌿 Relaxed</b><small>Slow & comforting</small></button>
+                            <button type="button" class="choice" data-group="mood" data-value="Romantic"><b>❤️ Romantic</b><small>Something special</small></button>
+                            <button type="button" class="choice" data-group="mood" data-value="Energetic"><b>⚡ Energetic</b><small>Bring the intensity</small></button>
+                            <button type="button" class="choice" data-group="mood" data-value="Adventurous"><b>✨ Adventurous</b><small>Surprise me</small></button>
+                        </div>
+                    </div>
+
+                    <div class="builder-actions">
+                        <button type="button" class="builder-back" id="builderBack">Back</button>
+                        <button type="button" class="builder-next" id="builderNext">Next step →</button>
+                    </div>
+
+                    <div class="recommendation" id="recommendation" aria-live="polite">
+                        <div class="recommendation-badge">YOUR CAFFORA CUP</div>
+                        <h3 id="recommendationName">Your signature is waiting.</h3>
+                        <p id="recommendationText">Complete the five choices and we'll suggest the look, taste and personality of your coffee.</p>
+                        <div class="recommendation-tags" id="recommendationTags"></div>
+                        <button type="button" class="add-to-cart custom-coffee-add" id="addCustomCoffee" data-name="Your Caffora Cup" data-price="149">Add this cup to cart</button>
+                        <button type="button" class="reset-builder" id="resetBuilder">Create another cup</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ingredients">
+            <div class="section-head center">
+                <div class="eyebrow">Quality signal</div>
+                <h2 class="title">Ingredients customers can taste.</h2>
+            </div>
+            <div class="ingredient-container">
+                <div class="ingredient">
+                    <div>🌱</div>
+                    <h3>Premium beans</h3>
+                    <p>Selected for aroma and depth.</p>
+                </div>
+                <div class="ingredient">
+                    <div>🍯</div>
+                    <h3>Natural honey</h3>
+                    <p>A distinctive sweetness.</p>
+                </div>
+                <div class="ingredient">
+                    <div>🍫</div>
+                    <h3>Premium cocoa</h3>
+                    <p>For indulgent drink profiles.</p>
+                </div>
+                <div class="ingredient">
+                    <div>🥥</div>
+                    <h3>Fresh coconut</h3>
+                    <p>A memorable flavour twist.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <div class="section-head">
+                <div class="eyebrow">Built-in marketing</div>
+                <h2 class="title">The visit is part of the product.</h2>
+                <p class="subtitle">
+                    The photo booth and presentation style give customers a reason to stay, capture and share.
+                </p>
+            </div>
+            <div class="experience">
+                <div class="experience-box">
+                    <h2>📸 Our Photo Booth</h2>
+                    <p>Every visit can become a Caffora moment customers want to remember and post.</p>
+                </div>
+                <div class="experience-copy">
+                    <h3>Why it matters</h3>
+                    <p>
+                        Instead of relying only on paid advertising, the cafe gives guests a visual experience worth sharing. This creates social proof, repeat visits and a steady stream of local awareness.
+                    </p>
+                    <br>
+                    <strong>Experience → Content → Discovery</strong>
+                </div>
+            </div>
+        </section>
+
+        <section id="promotion" class="promotion">
+            <div class="eyebrow">Customer-powered promotion</div>
+            <h2>Reward the share. Grow the community.</h2>
+            <div class="discount">20% OFF</div>
+            <p>
+                Take a photo, share your cafe moment, tag CAFFORA and receive an incentive on your bill. The exact offer can be adjusted as the program is tested.
+            </p>
+            <div class="steps">
+                <div class="step">
+                    <span>01</span>
+                    <h3>Take a photo</h3>
+                    <p>Capture the moment at the cafe.</p>
+                </div>
+                <div class="step">
+                    <span>02</span>
+                    <h3>Post your story</h3>n
+                    <p>Share the experience publicly.</p>
+                </div>
+                <div class="step">
+                    <span>03</span>
+                    <h3>Tag the cafe</h3>
+                    <p>Help new guests discover us.</p>
+                </div>
+                <div class="step">
+                    <span>04</span>
+                    <h3>Get rewarded</h3>
+                    <p>Show the post and claim the incentive.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="business">
+            <div class="section-head center">
+                <div class="eyebrow">Revenue architecture</div>
+                <h2 class="title">One cafe. Multiple revenue streams.</h2>
+                <p class="subtitle">
+                    The model begins with beverages and expands through higher-margin add-ons, experiences and repeatable customer acquisition.
+                </p>
+            </div>
+            <div class="business-container">
+                <article class="business-card">
+                    <h3>☕ Coffee & specialty beverages</h3>
+                    <p>Premium signature drinks form the core of daily sales and repeat visits.</p>
+                </article>
+                <article class="business-card">
+                    <h3>✨ Premium ingredients</h3>
+                    <p>Unique combinations support premium pricing and seasonal menu drops.</p>
+                </article>
+                <article class="business-card">
+                    <h3>🍰 Snacks & desserts</h3>
+                    <p>Food pairings increase basket size and extend the customer visit.</p>
+                </article>
+                <article class="business-card">
+                    <h3>🎁 Merchandise</h3>
+                    <p>Branded mugs, coffee products and giftable items add retail revenue.</p>
+                </article>
+                <article class="business-card">
+                    <h3>📸 Experience packages</h3>
+                    <p>Photo booth access and curated moments can be packaged for groups.</p>
+                </article>
+                <article class="business-card">
+                    <h3>🎉 Events & private bookings</h3>
+                    <p>Birthdays, proposals, college events and small celebrations create booked revenue.</p>
+                </article>
+                <article class="business-card">
+                    <h3>🤝 Referral promotions</h3>
+                    <p>Loyalty and referral incentives turn existing customers into a measurable acquisition channel.</p>
+                </article>
+                <article class="business-card">
+                    <h3>📦 Takeaway & delivery</h3>
+                    <p>Online ordering can extend the catchment area beyond cafe seating.</p>
+                </article>
+                <article class="business-card">
+                    <h3>📍 Future locations</h3>
+                    <p>A repeatable customer experience can support expansion into additional sites.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="customers" class="customers">
+            <div class="section-head">
+                <div class="eyebrow">Audience</div>
+                <h2 class="title">Designed for people who buy, share and return.</h2>
+                <p class="subtitle">
+                    Clear customer segments help shape location, pricing, partnerships and launch marketing.
+                </p>
+            </div>
+            <div class="customer-grid">
+                <article class="customer-card">
+                    <h3>Primary customers</h3>
+                    <p>Frequent cafe users and social groups who value an experience alongside the drink.</p>
+                    <ul>
+                        <li>College students</li>
+                        <li>Young professionals</li>
+                        <li>Couples</li>
+                        <li>Friends & groups</li>
+                        <li>Content creators</li>
+                    </ul>
+                </article>
+                <article class="customer-card">
+                    <h3>Secondary customers</h3>
+                    <p>Occasional and event-led visitors who expand demand beyond daily cafe traffic.</p>
+                    <ul>
+                        <li>Families</li>
+                        <li>Corporate customers</li>
+                        <li>Tourists</li>
+                        <li>Event customers</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-head center">
+                <div class="eyebrow">Positioning</div>
+                <h2 class="title">What makes the concept different?</h2>
+            </div>
+            <div class="difference-grid">
+                <article class="difference-card">
+                    <div class="icon">☕</div>
+                    <h3>Specialty coffee</h3>
+                    <p>Unique combinations and premium ingredients.</p>
+                </article>
+                <article class="difference-card">
+                    <div class="icon">📸</div>
+                    <h3>Shareable experience</h3>
+                    <p>Photo booth and visually attractive presentation.</p>
+                </article>
+                <article class="difference-card">
+                    <div class="icon">📱</div>
+                    <h3>Customer-powered marketing</h3>
+                    <p>Customers post their visit and receive an incentive.</p>
+                </article>
+                <article class="difference-card">
+                    <div class="icon">🎁</div>
+                    <h3>Loyalty & referral</h3>
+                    <p>Existing customers help bring in new customers.</p>
+                </article>
+                <article class="difference-card">
+                    <div class="icon">🎉</div>
+                    <h3>Events</h3>
+                    <p>Birthdays, proposals, celebrations and college events.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projection" class="projection">
+            <div class="section-head">
+                <div class="eyebrow">Illustrative planning model</div>
+                <h2 class="title">A simple path from revenue to return.</h2>
+                <p class="subtitle">
+                    These figures are examples for planning, not claims. The final model should be rebuilt using the selected location, menu pricing, capacity and expected footfall.
+                </p>
+            </div>
+            <div class="projection-layout">
+                <div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Metric</th>
+                                    <th>Illustrative example</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Average bill</td><td>₹250</td></tr>
+                                <tr><td>Customers per day</td><td>150</td></tr>
+                                <tr><td>Daily revenue</td><td>₹37,500</td></tr>
+                                <tr><td>Monthly revenue</td><td>₹11.25 lakh</td></tr>
+                                <tr><td>Annual revenue</td><td>₹1.35 crore</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="projection-note">Assumes 30 operating days per month and 12 months per year.</p>
+                </div>
+                <div class="flow">
+                    <div class="flow-item"><span>Revenue</span><strong>₹11.25L / month</strong></div>
+                    <div class="flow-item"><span>Operating costs</span><strong>To be validated</strong></div>
+                    <div class="flow-item"><span>Gross profit</span><strong>Scenario-based</strong></div>
+                    <div class="flow-item"><span>Net profit</span><strong>Scenario-based</strong></div>
+                    <div class="flow-item"><span>Investor return</span><strong>Per agreed structure</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="investment" class="investment">
+            <div class="section-head">
+                <div class="eyebrow">The ask</div>
+                <h2 class="title">An opportunity built for disciplined growth.</h2>
+                <p class="subtitle">
+                    The figures below are placeholders for an investor-ready conversation and must be finalized after location, quotations and the funding structure are agreed.
+                </p>
+            </div>
+            <div class="investment-layout">
+                <div class="return-box">
+                    <h3>What the investment supports</h3>
+                    <p>Launch the first cafe with the product quality, customer experience and operating runway needed to learn quickly and build a repeatable brand.</p>
+                    <a href="#contact" class="btn">Partner with us</a>
+                </div>
+                <div class="investment-box">
+                    <h3>Illustrative investment requirement</h3>
+                    <div class="key-figures">
+                        <div class="figure"><small>Investment required</small><strong>₹15 Lakhs</strong></div>
+                        <div class="figure"><small>Founder contribution</small><strong>₹5 Lakhs</strong></div>
+                        <div class="figure"><small>Total project cost</small><strong>₹20 Lakhs</strong></div>
+                    </div>
+                    <h3>Planned use of funds</h3>
+                    <ul class="funds">
+                        <li><span>30%</span> Cafe setup & interiors</li>
+                        <li><span>20%</span> Equipment</li>
+                        <li><span>15%</span> Initial inventory</li>
+                        <li><span>15%</span> Marketing</li>
+                        <li><span>10%</span> Technology</li>
+                        <li><span>10%</span> Working capital</li>
+                    </ul>
+                    <h3 style="margin-top: 24px">Investor participation</h3>
+                    <p>Potential structures include equity, revenue share or profit share. The exact structure, return terms and governance should be decided before presenting to an investor.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div>
+                <h2>CAFFORA</h2>
+                <p>More than coffee. An experience customers remember and investors can understand.</p>
+            </div>
+            <div class="contact-details">
+                <h3>Visit & connect</h3>
+                <p>📍 Near SLA,K.K.Nagar,Chennai,India</p>
+                <p>📞 <a href="tel:+919876543210">+91 98765 43210</a></p>
+                <p>✉️ <a href="mailto:hello@caffora.in">hello@caffora.in</a></p>
+                <p>📷 <a href="https://instagram.com" target="_blank" rel="noreferrer">@caffora</a></p>
+            </div>
+            <div class="footer-offer">
+                <span>20% OFF</span>
+                <p>Share your café moment, tag us and enjoy the customer promotion.</p>
+                <a href="#promotion">See how it works →</a>
+            </div>
+        </div>
+        <p class="footer-note">Investor conversations: replace the sample contact details with your official information.</p>
+    </footer>
+
+<script>
+(() => {
+    const nav = document.querySelector('nav');
+    const navLinks = nav.querySelectorAll('a[href^="#"]');
+
+    function smoothScrollTo(target) {
+        const navOffset = nav.getBoundingClientRect().height + 18;
+        const targetTop = target.getBoundingClientRect().top + window.scrollY - navOffset;
+        const startTop = window.scrollY;
+        const distance = targetTop - startTop;
+        const duration = Math.min(1250, Math.max(750, Math.abs(distance) * 0.65));
+        const startTime = performance.now();
+
+        function step(timestamp) {
+            const progress = Math.min((timestamp - startTime) / duration, 1);
+            const eased = progress < 0.5
+                ? 2 * progress * progress
+                : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+            window.scrollTo(0, startTop + distance * eased);
+            if (progress < 1) requestAnimationFrame(step);
+        }
+
+        requestAnimationFrame(step);
+    }
+
+    navLinks.forEach(link => link.addEventListener('click', event => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (!target) return;
+        event.preventDefault();
+        history.pushState(null, '', link.getAttribute('href'));
+        smoothScrollTo(target);
+    }));
+})();
+
+(() => {
+  const state = { coffee:null, milk:null, bean:null, sugar:null, mood:null };
+  const steps = [...document.querySelectorAll('.builder-step')];
+  const choices = [...document.querySelectorAll('.choice')];
+  const next = document.getElementById('builderNext');
+  const back = document.getElementById('builderBack');
+  const progress = document.getElementById('progressBar');
+  const progressText = document.getElementById('builderProgress');
+  const recommendation = document.getElementById('recommendation');
+  const name = document.getElementById('recommendationName');
+  const text = document.getElementById('recommendationText');
+  const tags = document.getElementById('recommendationTags');
+  const reset = document.getElementById('resetBuilder');
+    const addCustomCoffee = document.getElementById('addCustomCoffee');
+    const builderPrice = document.getElementById('builderPrice');
+  let current = 1;
+
+    const priceOptions = {
+        coffee: { Espresso:149, Americano:159, Latte:179, Cappuccino:189 },
+        milk: { 'Full Cream Milk':0, 'Low Fat Milk':0, 'Oat Milk':25, 'Almond Milk':25, 'Coconut Milk':30, 'No Milk':0 },
+        bean: { Arabica:20, Robusta:10, 'Arabica–Robusta Blend':15, 'Dark Roast Arabica':25 },
+        sugar: { 'No Sugar':0, 'Cane Sugar':0, 'Brown Sugar':10, Honey:15, Jaggery:10 },
+        mood: { Focused:0, Happy:5, Relaxed:0, Romantic:15, Energetic:5, Adventurous:20 }
+    };
+    function currentPrice() {
+        return Object.entries(priceOptions).reduce((sum, [group, prices]) => sum + (state[group] ? prices[state[group].value] : 0), 0);
+    }
+
+  function selectedFor(step) {
+    const group = steps[step-1].querySelector('.choice')?.dataset.group;
+    return group && state[group];
+  }
+  function render() {
+    steps.forEach((s,i) => s.classList.toggle('active', i === current-1));
+    progress.style.width = `${current * 20}%`;
+    progressText.textContent = `Step ${current} of 5`;
+    back.style.visibility = current === 1 ? 'hidden' : 'visible';
+    next.textContent = current === 5 ? 'Create my cup →' : 'Next step →';
+    next.disabled = !selectedFor(current);
+    builderPrice.textContent = `₹${currentPrice() || 149}`;
+  }
+
+  choices.forEach(btn => btn.addEventListener('click', () => {
+    const group = btn.dataset.group;
+    choices.filter(x => x.dataset.group === group).forEach(x => x.classList.remove('selected'));
+    btn.classList.add('selected');
+    state[group] = { value: btn.dataset.value, desc: btn.dataset.desc };
+    render();
+  }));
+
+  next.addEventListener('click', () => {
+    if (!selectedFor(current)) return;
+    if (current < 5) { current++; render(); }
+    else showRecommendation();
+  });
+
+  back.addEventListener('click', () => { if (current > 1) { current--; render(); } });
+
+  function showRecommendation() {
+    const mood = state.mood.value;
+    const profiles = {
+      Focused: { coffee:'Espresso', title:'The Caffora Focus', vibe:'sharp, concentrated and clean', look:'a deep amber crema with a refined finish' },
+      Happy: { coffee:'Latte', title:'The Caffora Sunshine', vibe:'smooth, sweet and uplifting', look:'a creamy golden surface with a soft, silky texture' },
+      Relaxed: { coffee:'Cappuccino', title:'The Caffora Calm', vibe:'warm, balanced and comforting', look:'a velvety foam cap with a warm roasted aroma' },
+      Romantic: { coffee:'Mocha', title:'The Caffora Amour', vibe:'rich, silky and indulgent', look:'a glossy chocolate-brown finish with a luxurious crema' },
+      Energetic: { coffee:'Espresso', title:'The Caffora Spark', vibe:'bold, intense and powerful', look:'a dark, aromatic crema with a strong visual presence' },
+      Adventurous: { coffee:'Signature Blend', title:'The Caffora Explorer', vibe:'layered, unexpected and memorable', look:'a complex, aromatic cup with contrasting layers' }
+    };
+    const p = profiles[mood] || profiles.Happy;
+    const milk = state.milk.value;
+    const bean = state.bean.value;
+    const sugar = state.sugar.value;
+    const coffee = state.coffee.value;
+
+    name.textContent = p.title;
+    builderPrice.textContent = `₹${currentPrice()}`;
+    addCustomCoffee.dataset.name = p.title;
+    addCustomCoffee.dataset.price = currentPrice();
+    text.textContent = `Your ${coffee.toLowerCase()} with ${milk.toLowerCase()}, ${bean.toLowerCase()} beans and ${sugar.toLowerCase()} is designed to feel ${p.vibe}. Expect ${p.look}. ${state.bean.desc}; the milk brings ${state.milk.desc}; and the sweetness keeps the finish ${state.sugar.desc}. Perfect for a ${mood.toLowerCase()} moment.`;
+    tags.innerHTML = [coffee, milk, bean, sugar, mood].map(v => `<span>${v}</span>`).join('');
+    recommendation.classList.add('show');
+    recommendation.scrollIntoView({ behavior:'smooth', block:'nearest' });
+    next.style.display = 'none';
+    back.style.display = 'none';
+  }
+
+  reset.addEventListener('click', () => {
+    Object.keys(state).forEach(k => state[k] = null);
+    choices.forEach(x => x.classList.remove('selected'));
+    current = 1;
+    recommendation.classList.remove('show');
+    next.style.display = '';
+    back.style.display = '';
+    render();
+  });
+
+  render();
+})();
+
+(() => {
+    const catalog = {
+        coffee: [
+            ['Orange Blossom Flat White', 'Espresso, silky milk and a bright orange blossom finish.', '🍊', 199],
+            ['Maple Oat Latte', 'Oat milk latte with toasted maple sweetness and a soft finish.', '🥛', 209],
+            ['Smoked Cinnamon Cortado', 'Short coffee, warm spice and a gently smoked cinnamon aroma.', '🌿', 189],
+            ['Rose Cardamom Latte', 'Fragrant rose, green cardamom and velvety steamed milk.', '🌹', 219]
+        ],
+        dessert: [
+            ['Pistachio Financier', 'A small golden almond cake with pistachio and browned butter.', '🍰', 149],
+            ['Chocolate Espresso Tart', 'Dark chocolate ganache with a crisp coffee-infused pastry shell.', '🍫', 219],
+            ['Mango Saffron Pudding', 'Silky mango custard lifted with saffron and toasted coconut.', '🥭', 189],
+            ['Cinnamon Churro Bites', 'Warm crisp bites with cinnamon sugar and chocolate dip.', '🥨', 169],
+            ['Lemon Olive Oil Cake', 'Tender citrus cake with a clean lemon glaze and olive oil richness.', '🍋', 179],
+            ['Brown Butter Blondie', 'Chewy caramelised blondie with roasted pecans and sea salt.', '🧈', 159],
+            ['Coconut Tres Leches', 'Moist milk cake with coconut cream and a light toasted topping.', '🥥', 199]
+        ],
+        'ice-cream': [
+            ['Espresso Crunch Gelato', 'Cold brew gelato folded with crisp espresso caramel shards.', '🍨', 209],
+            ['Mango Kulfi Cloud', 'Creamy mango kulfi with pistachio and a delicate saffron note.', '🥭', 189],
+            ['Dark Chocolate Scoop', 'Intense single-origin chocolate gelato with a smooth finish.', '🍫', 179],
+            ['Coconut Jaggery Swirl', 'Coconut ice cream rippled with warm, earthy jaggery caramel.', '🥥', 189],
+            ['Strawberry Basil Sorbet', 'Fresh strawberry sorbet with a cool, aromatic basil lift.', '🍓', 169],
+            ['Vanilla Bean Float', 'Vanilla bean ice cream with sparkling cream soda and citrus zest.', '🍦', 199],
+            ['Brownie Sundae', 'Chocolate ice cream, warm brownie, fudge sauce and roasted nuts.', '🍫', 239]
+        ],
+        refreshers: [
+            ['Peach Jasmine Iced Tea', 'Fragrant jasmine tea, ripe peach and a clean citrus finish.', '🍑', 149],
+            ['Cucumber Mint Spritz', 'Cool cucumber, fresh mint and sparkling water over crushed ice.', '🥒', 139],
+            ['Passionfruit Soda', 'Tart passionfruit, lime and bright bubbles for a tropical lift.', '🍹', 169],
+            ['Watermelon Lime Cooler', 'Fresh watermelon juice with lime, basil and chilled ice.', '🍉', 159],
+            ['Pomegranate Fizz', 'Ruby pomegranate, orange blossom and sparkling citrus.', '🍷', 179],
+            ['Blueberry Lavender Tea', 'Iced berry tea with a gentle lavender aroma and lemon.', '🫐', 169],
+            ['Ginger Citrus Tonic', 'Zesty orange, lemon and ginger with a crisp tonic finish.', '🍋', 159]
+        ]
+    };
+    const products = document.querySelector('.ready-products');
+    Object.entries(catalog).forEach(([category, items]) => items.forEach(([name, description, icon, price]) => {
+        products.insertAdjacentHTML('beforeend', `<article class="coffee-card premium-card" data-category="${category}"><div class="product-top"><span class="product-tag">${category.replace('-', ' ').toUpperCase()}</span><span class="product-icon">${icon}</span></div><h3>${name}</h3><p>${description}</p><div class="product-meta"><span>CAFFORA PICK</span><strong>₹${price}</strong><button class="add-to-cart" type="button" data-name="${name}" data-price="${price}">Add +</button></div></article>`);
+    }));
+})();
+
+(() => {
+    const cart = [];
+    const drawer = document.getElementById('cartDrawer');
+    const overlay = document.getElementById('cartOverlay');
+    const items = document.getElementById('cartItems');
+    const count = document.getElementById('cartCount');
+    const total = document.getElementById('cartTotal');
+    const products = [...document.querySelectorAll('.premium-card')];
+
+    function renderCart() {
+        const itemCount = cart.reduce((sum, item) => sum + item.quantity, 0);
+        const subtotal = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+        count.textContent = itemCount;
+        total.textContent = `₹${subtotal}`;
+        items.innerHTML = cart.length ? cart.map((item, index) => `<div class="cart-line"><div><strong>${item.name}</strong><small>₹${item.price} each</small></div><strong>₹${item.price * item.quantity}</strong><div class="cart-qty"><button type="button" data-cart-action="decrease" data-index="${index}" aria-label="Remove one ${item.name}">−</button><span>${item.quantity}</span><button type="button" data-cart-action="increase" data-index="${index}" aria-label="Add one ${item.name}">+</button></div></div>`).join('') : '<p class="cart-empty">Your cart is waiting for something delicious.</p>';
+    }
+
+    function openCart() { drawer.classList.add('open'); drawer.setAttribute('aria-hidden', 'false'); }
+    function closeCart() { drawer.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); }
+    document.getElementById('cartTrigger').addEventListener('click', openCart);
+    document.getElementById('cartClose').addEventListener('click', closeCart);
+    overlay.addEventListener('click', closeCart);
+
+    document.querySelector('.checkout-btn').addEventListener('click', () => {
+        if (!cart.length) return;
+        cart.length = 0;
+        count.textContent = '0';
+        total.textContent = '₹0';
+        items.innerHTML = '<div class="order-confirmation"><strong>Thank you for your order!</strong><p>Your coffee is being prepared. Please wait patiently while we make it fresh for you.</p></div>';
+    });
+
+    document.querySelectorAll('.add-to-cart').forEach(button => button.addEventListener('click', () => {
+        const existing = cart.find(item => item.name === button.dataset.name);
+        if (existing) existing.quantity += 1;
+        else cart.push({ name: button.dataset.name, price: Number(button.dataset.price), quantity: 1 });
+        renderCart();
+        openCart();
+    }));
+
+    items.addEventListener('click', event => {
+        const button = event.target.closest('[data-cart-action]');
+        if (!button) return;
+        const item = cart[Number(button.dataset.index)];
+        if (button.dataset.cartAction === 'increase') item.quantity += 1;
+        else item.quantity -= 1;
+        if (item.quantity <= 0) cart.splice(Number(button.dataset.index), 1);
+        renderCart();
+    });
+
+    document.querySelectorAll('.menu-tab').forEach(tab => tab.addEventListener('click', () => {
+        document.querySelectorAll('.menu-tab').forEach(item => item.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter;
+        document.querySelector('.ready-products').classList.remove('initial-coffee');
+        products.forEach(product => product.classList.toggle('is-hidden', filter !== 'all' && product.dataset.category !== filter));
+    }));
+    renderCart();
+})();
+</script>
+
+</body>
+</html>

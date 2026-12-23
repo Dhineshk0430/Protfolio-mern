@@ -1,0 +1,20 @@
+<script>
+let arr = [1,1,1,2,3,2,2,4,5,6]
+let result = []
+
+for (let i = 0; i < arr.length; i++) {
+    let count = 0
+    for (let j = 0; j < result.length; j++) {
+        if(arr[i]===result[j]){
+            count++
+        }
+        
+    }
+
+    if(count===0){
+        result[result.length]= arr[i]
+    } 
+    
+}
+ console.log(result);
+</script>

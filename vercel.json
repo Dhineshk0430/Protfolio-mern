@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/((?!tasks/|assets/|projects/).*)", "destination": "/index.html" }
+  ]
+}

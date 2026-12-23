@@ -1,0 +1,54 @@
+<script>
+    // const arr = ["react","css","js"]
+// let copy =""
+
+// for (let a = 0; a<arr.length;a++){
+//     copy[a]=arr[a]
+// }
+
+// console.log(copy);
+
+
+// const number = [100,20,40,10,5,1000]
+
+// let smallest = Infinity
+// let secondSmallest = Infinity
+
+// for(let a = 0; a<number.length;a++){
+//     if(number[a]<smallest){
+//         secondSmallest= smallest;
+//         smallest = number[a]
+//     }
+//     else if(number[a]< secondSmallest && number[a] !== smallest){
+//         secondSmallest = number[a]
+        
+//     }
+  
+// }
+// console.log(smallest);
+// console.log(secondSmallest)
+
+
+const number = [40, 10, 30, 20, 50];
+
+let n = 2;
+
+for (let i = 0; i < number.length; i++) {
+
+    for (let j = i + 1; j < number.length; j++) {
+
+        if (number[i] > number[j]) {
+
+            let temp = number[i];
+            number[i] = number[j];
+            number[j] = temp;
+
+        }
+    }
+}
+
+console.log(number[n - 1]);
+
+
+
+</script>

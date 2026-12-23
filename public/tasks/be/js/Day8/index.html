@@ -1,0 +1,68 @@
+<script>
+    // Task 1
+    const greet = (name, callback) => callback(name)
+    greet("Mukund", (name) => console.log(`Hello ${name}, Welcome to JavaScript!`))
+
+    // Task 2
+    const counter = () => {
+        let count = 0
+        return () => {
+            count++
+            console.log(count)
+        }
+    }
+    const add = counter()
+    add()
+    add()
+    add()
+    add()
+    add()
+
+    // Task 3
+    const check = (num) => new Promise((resolve, reject) => {
+        if (num % 2 === 0) {
+            resolve("Even Number")
+        } else {
+            reject("Odd Number")
+        }
+    })
+
+    console.log("Input: 10")
+    check(10)
+        .then((msg) => console.log(msg))
+        .catch((msg) => console.log(msg))
+
+    console.log("Input: 7")
+    check(7)
+        .then((msg) => console.log(msg))
+        .catch((msg) => console.log(msg))
+
+    // Task 4
+    const wait = () => new Promise((resolve) => {
+        setTimeout(() => resolve("Data Received Successfully"), 3000)
+    })
+
+    const load = async () => {
+        console.log("Loading...")
+        const msg = await wait()
+        console.log(msg)
+        console.log("Process Completed")
+    }
+    load()
+
+    // Task 5
+    const getUsers = async () => {
+        try {
+            const res = await fetch("https://jsonplaceholder.typicode.com/users")
+            const users = await res.json()
+            users.forEach((user) => {
+                console.log(`Name  : ${user.name}`)
+                console.log(`Email : ${user.email}`)
+                console.log(`City  : ${user.address.city}`)
+            })
+        } catch (err) {
+            console.log("Error fetching users", err)
+        }
+    }
+    getUsers()
+</script>

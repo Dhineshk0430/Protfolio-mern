@@ -1,0 +1,102 @@
+<script>
+//     const myAccount = ()=>{
+//         let balance = 1000
+
+//         const deposit = (money)=>{
+//             balance+=money
+//             return balance
+            
+//         }
+
+//         const withdraw = (money)=>{
+//            if(balance>=money){
+//              balance-=money
+//             return balance
+             
+//            }
+//            else{
+//             console.log("Insufficient Balance");
+            
+//            }
+//         }
+//         const checkBalance = ()=>{
+//            return balance
+            
+//         }
+
+//         return{
+//             deposit,
+//             withdraw,
+//             checkBalance
+//         }
+
+//     }
+
+//     const account = myAccount()
+
+//  console.log(account.deposit(1000));
+//  console.log(account.withdraw(400));
+// console.log(account.withdraw(10000));
+ 
+
+
+    // Task 1
+    const arr =[3, 5, 9, 10, 12, 14]
+
+    arr.forEach((num)=>{
+        if(num % 3 === 0){
+            console.log(num)
+        }
+    })
+
+    // Task 2
+    const objarr = [{ name: "react", price: 5000 }, { name: "JS", price: 5000 }, { name: "Node", price: 36000 }, { name: "HTML", price: 37000 }, { name: "CSS", price: 7000 }]
+    const newarr = objarr.map((course) => course.name)
+
+    console.log(newarr)
+
+    // Task 3
+    const course = objarr.find((course) => course.price > 30000)
+    console.log(course)
+
+    // Task 4
+    const courses = objarr.filter((course) => course.price <= 7000)
+    console.log(courses)
+
+    // Task 5
+    const total = objarr.reduce((sum, course) => sum + course.price, 0)
+    const average = total / objarr.length
+    console.log(total)
+    console.log(average)
+
+    // Task 6
+    const first = objarr.find((course) => course.price >= 5000 && course.price <= 10000)
+    const all = objarr.filter((course) => course.price >= 5000 && course.price <= 10000)
+    console.log(first)
+    console.log(all)
+    console.log(objarr.find((course) => course.price > 40000))
+    console.log(objarr.filter((course) => course.price > 40000))
+
+    // Task 7
+    const cart = [
+        { name: "Keyboard", price: 800, quantity: 2 },
+        { name: "Mouse", price: 500, quantity: 0 },
+        { name: "Headset", price: 1200, quantity: 1 }
+    ]
+    const selected = cart.filter((item) => item.quantity > 0)
+    const bill = selected.map((item) => ({
+        name: item.name,
+        subtotal: item.price * item.quantity
+    }))
+    const final = bill.reduce((sum, item) => sum + item.subtotal, 0)
+    console.log(bill)
+    console.log(final)
+
+    // Task 8
+    const marks = [45, 60, 75]
+    const updated = marks.map((mark) => mark + 5)
+    console.log(updated)
+    updated.forEach((mark) => console.log(mark))
+
+
+</script>
