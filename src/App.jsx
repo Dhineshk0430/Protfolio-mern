@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
+import ScrollProgress from './components/ScrollProgress';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import ScrollShowcase from './components/ScrollShowcase';
 import AboutSkills from './components/AboutSkills';
 import DailyTasksDashboard from './components/DailyTasksDashboard';
 import ProjectsSection from './components/ProjectsSection';
@@ -36,9 +38,11 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#171717] text-[#F8F7FA]">
+      <ScrollProgress />
       <Navbar activeSection={activeSection} />
-      <main>
+      <main className="overflow-x-clip">
         <Hero />
+        <ScrollShowcase />
         <AboutSkills />
         <DailyTasksDashboard />
         <ProjectsSection />
