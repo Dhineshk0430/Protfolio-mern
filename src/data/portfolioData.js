@@ -422,6 +422,7 @@ export const TASK_TRACKS = {
         { day: 'Day 09', name: 'Multi-Field Form Handling & Table State', liveUrl: '/tasks/be/react/day9/index.html', githubUrl: `${REPO_MERN_REACT}/tree/main/Day9/formhandling` },
         { day: 'Day 10', name: 'Controlled Inputs & Add Task Records (Router Pages)', liveUrl: '/tasks/be/react/day10/index.html', githubUrl: `${REPO_MERN_REACT}/tree/main/Day10/taskapp` },
         { day: 'Day 11', name: 'Register, Login Validation & LocalStorage Dashboard', liveUrl: '/tasks/be/react/day11/index.html', githubUrl: `${REPO_MERN_REACT}/tree/main/Day11/authapp` },
+        { day: 'Day 12', name: 'useEffect Dependency Array, Timers & Cleanup (Tasks 1–5)', liveUrl: '/tasks/be/react/day12/index.html', githubUrl: `${REPO_MERN_REACT}/tree/main/Day12/taskapp` },
         { day: 'Test', name: 'MERN React Assessment Paper (Dec 12)', liveUrl: '/tasks/be/react/test/React_Test_12_12_26.pdf', githubUrl: `${REPO_MERN_REACT}/tree/main/test` },
       ],
     },
